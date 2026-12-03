@@ -2,6 +2,14 @@
 
 An interactive map of every building advertised in an affordable housing lottery on NYC Housing Connect since July 2020: 2,142 buildings in 1,754 lotteries across all five boroughs.
 
+
+## Video
+
+
+
+https://github.com/user-attachments/assets/70887879-410e-4cff-aaa0-783f8fec19e2
+
+
 ## What it does
 
 - Colors each borough with its own pastel fill and each pin by lottery status: accepting applications, reviewing applicants, all units filled, or closed.
